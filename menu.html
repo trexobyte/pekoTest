@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FPWGEZTBBL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FPWGEZTBBL');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Menu | Peko Peko Eatery - Order via WhatsApp</title>
+    <meta name="description" content="Full menu at Peko Peko Eatery (PekoPeko), Sunakothi &amp; Thecho. Pizza, momo, keema noodles, wings &amp; more. Select items and order on WhatsApp.">
+    <meta property="og:title" content="Menu | Peko Peko Eatery">
+    <meta property="og:description" content="Full menu at Peko Peko Eatery, Sunakothi &amp; Thecho. Pizza, momo, keema noodles, wings &amp; more. Select items and order on WhatsApp.">
+    <meta property="og:url" content="https://pekopeko.com.np/menu.html">
+    <meta property="og:image" content="https://pekopeko.com.np/images/main/hero_dishes.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://pekopeko.com.np/menu.html">
+    <meta name="theme-color" content="#dc143c">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Menu",
+        "name": "Peko Peko Eatery Menu",
+        "alternateName": "PekoPeko Eatery Menu",
+        "url": "https://pekopeko.com.np/menu.html",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://pekopeko.com.np/menu.html"
+        },
+        "publisher": {
+            "@type": "Restaurant",
+            "name": "Peko Peko Eatery"
+        }
+    }
+    </script>
+</head>
+<body class="menu-page">
+
+    <header class="menu-page-header" role="banner">
+        <div class="container menu-page-header__inner">
+            <a href="index.html" class="menu-page-header__logo" aria-label="Peko Peko Eatery Home">
+                <img src="logo.webp" alt="" width="48" height="48">
+            </a>
+            <nav class="menu-page-header__nav" aria-label="Menu page navigation">
+                <a href="index.html" class="menu-page-header__link">Home</a>
+                <a href="blogs/index.html" class="menu-page-header__link">Blogs</a>
+                <a href="index.html#visit" class="menu-page-header__link">Visit</a>
+                <a href="tel:+9779849089199" class="menu-page-header__link menu-page-header__link--accent">9849089199</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="menu-page-main">
+        <div class="menu-page-hero">
+            <div class="container menu-page-hero__inner">
+                <p class="menu-page-eyebrow">Sunakothi &middot; Lalitpur</p>
+                <h1 class="menu-page-title">Menu</h1>
+                <p class="menu-page-intro">
+                    Tap <strong>Add</strong> on any dish, then <strong>View order</strong> to review and send on WhatsApp.
+                </p>
+            </div>
+        </div>
+
+        <nav class="menu-order-nav" id="menuCategoryNav" aria-label="Menu categories"></nav>
+
+        <div class="container menu-order-tip-wrap">
+            <p class="menu-order-tip">
+                Filter by category &middot; <strong>Add</strong> items as you browse.
+                <strong class="menu-order-tip__thali">Khana Thali - pre-order only, minimum 4 people.</strong>
+            </p>
+        </div>
+
+        <div id="menuOrderGrid" class="menu-order-grid"></div>
+    </main>
+
+    <!-- ===== FLOATING DRINKS BUTTON ===== -->
+    <button type="button" class="drinks-fab" id="drinksFab" aria-label="Open drinks menu">
+        <span class="drinks-fab__icon">&#129380;</span>
+        <span class="drinks-fab__label">Drinks</span>
+    </button>
+
+    <!-- ===== DRINKS MENU PANEL ===== -->
+    <div class="drinks-panel" id="drinksPanel" aria-hidden="true">
+        <div class="drinks-panel__backdrop" id="drinksPanelBackdrop"></div>
+        <div class="drinks-panel__sheet" role="dialog" aria-modal="true" aria-labelledby="drinksPanelTitle">
+
+            <div class="drinks-panel__header">
+                <div class="drinks-panel__header-left">
+                    <span class="drinks-panel__eyebrow">Peko Peko Eatery</span>
+                    <h2 class="drinks-panel__title" id="drinksPanelTitle">&#129380; Drinks Menu</h2>
+                </div>
+                <button type="button" class="drinks-panel__close" id="drinksPanelClose" aria-label="Close drinks menu">&times;</button>
+            </div>
+
+            <div class="drinks-panel__body">
+                <div class="drinks-panel__grid">
+
+                    <!-- LEFT COLUMN -->
+                    <div class="drinks-panel__col">
+
+                        <section class="dcat">
+                            <h3 class="dcat__title">Mocktails</h3>
+                            <div class="dcat__list dcat__list--desc">
+                                <div class="dcat__row dcat__row--card">
+                                    <div class="dcat__row-info">
+                                        <span class="dcat__name">Sunrise Mocktail</span>
+                                        <span class="dcat__desc">Sweet grenadine layer topped with fresh orange juice and sparkling soda.</span>
+                                    </div>
+                                    <span class="dcat__price">300</span>
+                                </div>
+                                <div class="dcat__row dcat__row--card">
+                                    <div class="dcat__row-info">
+                                        <span class="dcat__name">Blue Angel</span>
+                                        <span class="dcat__desc">Refreshing blue curacao syrup, sweet lemon juice, sprite, and fresh mint.</span>
+                                    </div>
+                                    <span class="dcat__price">220</span>
+                                </div>
+                                <div class="dcat__row dcat__row--card">
+                                    <div class="dcat__row-info">
+                                        <span class="dcat__name">Cinderella</span>
+                                        <span class="dcat__desc">A premium blend of orange, pineapple, lemon juices with a dash of grenadine.</span>
+                                    </div>
+                                    <span class="dcat__price">270</span>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="dcat">
+                            <h3 class="dcat__title">Soft Drinks</h3>
+                            <div class="dcat__list">
+                                <div class="dcat__row"><span class="dcat__name">Coke</span><span class="dcat__price">95</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Fanta</span><span class="dcat__price">95</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Sprite</span><span class="dcat__price">95</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Soda</span><span class="dcat__price">95</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Mint Mojito</span><span class="dcat__price">200</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Mint Lime Refresher</span><span class="dcat__price">190</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Cold Milk Coffee</span><span class="dcat__price">280</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Peach Iced Tea</span><span class="dcat__price">175</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Lemon Iced Tea</span><span class="dcat__price">175</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Iced Lemon Water</span><span class="dcat__price">80</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Mango / Orange Juice</span><span class="dcat__price">150</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Cranberry / Pomegranate Juice</span><span class="dcat__price">160</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Lime Soda</span><span class="dcat__price">140</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Xtreme Energy Drink</span><span class="dcat__price">165</span></div>
+                            </div>
+                        </section>
+
+                        <section class="dcat">
+                            <h3 class="dcat__title">Hot Drinks</h3>
+                            <div class="dcat__list">
+                                <div class="dcat__row"><span class="dcat__name">Hot Chocolate</span><span class="dcat__price">200</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Milk Tea</span><span class="dcat__price">50</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Black Tea</span><span class="dcat__price">35</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Cardamom Milk Tea</span><span class="dcat__price">65</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Green Tea</span><span class="dcat__price">50</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Lemon Tea</span><span class="dcat__price">65</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Hot Lemon</span><span class="dcat__price">65</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Hot Lemon with Honey</span><span class="dcat__price">120</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Black Coffee <small>(Instant)</small></span><span class="dcat__price">50</span></div>
+                            </div>
+                        </section>
+
+                    </div><!-- /LEFT -->
+
+                    <!-- RIGHT COLUMN -->
+                    <div class="drinks-panel__col">
+
+                        <section class="dcat">
+                            <h3 class="dcat__title">Beer</h3>
+                            <div class="dcat__table-head dcat__table-head--2">
+                                <span>Brew</span><span>Price</span>
+                            </div>
+                            <div class="dcat__list">
+                                <div class="dcat__row">
+                                    <span class="dcat__name">Gorkha Strong <span class="dcat__badge dcat__badge--pop">Popular</span></span>
+                                    <span class="dcat__price">420</span>
+                                </div>
+                                <div class="dcat__row"><span class="dcat__name">Tuborg</span><span class="dcat__price">550</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Barasinghe Pilsner</span><span class="dcat__price">540</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Carlsberg</span><span class="dcat__price">590</span></div>
+                                <div class="dcat__row"><span class="dcat__name">Somersby Apple Cider</span><span class="dcat__price">260</span></div>
+                            </div>
+                        </section>
+
+                        <section class="dcat">
+                            <h3 class="dcat__title">Spirit Domestic</h3>
+                            <div class="dcat__table-head dcat__table-head--4">
+                                <span>Brand</span><span>Qtr</span><span class="dcat__col--hl">Half</span><span>Full</span>
+                            </div>
+                            <div class="dcat__list">
+                                <div class="dcat__row dcat__row--4"><span class="dcat__name">Old Durbar Regular</span><span>1050</span><span class="dcat__col--hl">2000</span><span>4000</span></div>
+                                <div class="dcat__row dcat__row--4">
+                                    <span class="dcat__name">Old Durbar Chimney <span class="dcat__badge dcat__badge--hero">Hero</span></span>
+                                    <span>1300</span><span class="dcat__col--hl">2600</span><span>5200</span>
+                                </div>
+                                <div class="dcat__row dcat__row--4"><span class="dcat__name">Mustang Gold</span><span>450</span><span class="dcat__col--hl">900</span><span>1400</span></div>
+                                <div class="dcat__row dcat__row--4"><span class="dcat__name">8848 Vodka</span><span>750</span><span class="dcat__col--hl">1500</span><span>3000</span></div>
+                                <div class="dcat__row dcat__row--4"><span class="dcat__name">Khukuri Rum</span><span>700</span><span class="dcat__col--hl">1400</span><span>2800</span></div>
+                                <div class="dcat__row dcat__row--4"><span class="dcat__name">Gurkhas &amp; Guns</span><span>1100</span><span class="dcat__col--hl">2200</span><span>4400</span></div>
+                                <div class="dcat__row dcat__row--4"><span class="dcat__name">Aaila</span><span>200</span><span class="dcat__col--hl">400</span><span>800</span></div>
+                            </div>
+                        </section>
+
+                        <section class="dcat">
+                            <h3 class="dcat__title">Spirit Imported</h3>
+                            <div class="dcat__table-head dcat__table-head--5">
+                                <span>Brand</span><span>Qtr</span><span>Half</span><span>Full</span><span>1L</span>
+                            </div>
+                            <div class="dcat__list">
+                                <div class="dcat__row dcat__row--5"><span class="dcat__name">Double Black</span><span>2400</span><span>4800</span><span>10000</span><span>13000</span></div>
+                                <div class="dcat__row dcat__row--5"><span class="dcat__name">Red Label</span><span>1800</span><span>3600</span><span>7500</span><span>9800</span></div>
+                                <div class="dcat__row dcat__row--5"><span class="dcat__name">Jack Daniel's</span><span>2100</span><span>4200</span><span>8400</span><span>11000</span></div>
+                            </div>
+                        </section>
+
+                        <section class="dcat">
+                            <h3 class="dcat__title">Wine</h3>
+                            <div class="dcat__table-head dcat__table-head--3">
+                                <span>Select Wines</span><span>Glass</span><span>Bottle</span>
+                            </div>
+                            <div class="dcat__list">
+                                <div class="dcat__row dcat__row--3"><span class="dcat__name">Big Master Red</span><span>400</span><span>1200</span></div>
+                                <div class="dcat__row dcat__row--3"><span class="dcat__name">Gossips Sweet Lips</span><span>600</span><span>2400</span></div>
+                            </div>
+                        </section>
+
+                    </div><!-- /RIGHT -->
+
+                </div><!-- /grid -->
+                <p class="drinks-panel__note">All prices in NPR &middot; Ask your server for today's specials</p>
+            </div>
+            <!-- Drinks cart sticky bar -->
+            <div class="drinks-panel__cart-bar" id="drinksCartBar">
+                <div class="drinks-panel__cart-bar-info">
+                    <strong id="drinksCartLabel">0 drinks added</strong>
+                    <span>Will be noted in your WhatsApp order</span>
+                </div>
+                <button type="button" class="drinks-panel__cart-bar-done" id="drinksCartDone">Done ✓</button>
+            </div>
+        </div>
+    </div><!-- /drinks-panel -->
+
+    <div class="menu-order-bar" id="menuOrderBar" role="region" aria-label="View your order">
+        <button type="button" class="menu-order-bar__btn" id="menuOrderBarOpen">
+            <span class="menu-order-bar__label">View order</span>
+            <span class="menu-order-bar__meta"><span id="menuOrderCount">0</span> items &middot; <span id="menuOrderTotal">Rs. 0</span></span>
+        </button>
+    </div>
+
+    <div class="menu-order-dialog" id="menuOrderDialog" aria-hidden="true">
+        <div class="menu-order-dialog__backdrop" id="menuOrderDialogBackdrop"></div>
+        <div class="menu-order-dialog__panel" role="dialog" aria-modal="true" aria-labelledby="menuDialogTitle">
+
+            <!-- Header -->
+            <div class="menu-order-dialog__header">
+                <div>
+                    <h2 class="menu-order-dialog__title" id="menuDialogTitle">Your Order</h2>
+                    <p class="menu-order-dialog__subtitle">Review &amp; send via WhatsApp</p>
+                </div>
+                <button type="button" class="menu-order-dialog__close" id="menuOrderDialogClose" aria-label="Close order">&times;</button>
+            </div>
+
+            <!-- Scrollable order list -->
+            <p class="menu-order-dialog__empty" id="menuCartEmpty">Your order is empty. Add dishes from the menu.</p>
+            <ul class="menu-order-dialog__list" id="menuCartList"></ul>
+
+            <!-- Footer: total + actions -->
+            <div class="menu-order-dialog__footer">
+                <div class="menu-order-dialog__total">
+                    <span>Total</span>
+                    <strong id="menuCartTotal">Rs. 0</strong>
+                </div>
+                <!-- Compact drinks upsell strip (hidden once drinks added) -->
+                <div class="cart-upsell-strip" id="cartUpsell">
+                    <span class="cart-upsell-strip__label">&#129380; Want a drink? <span class="cart-upsell-strip__hint">Tap to browse</span></span>
+                    <button type="button" class="cart-upsell-strip__btn" id="cartUpsellSeeAll">See drinks &rarr;</button>
+                </div>
+                <div class="menu-order-dialog__actions">
+                    <button type="button" class="menu-order-dialog__whatsapp" id="menuOrderWhatsapp" disabled>
+                        &#128241; Send Order on WhatsApp
+                    </button>
+                    <button type="button" class="menu-order-dialog__clear" id="menuOrderClear">Clear order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="menu-page-footer">
+        <div class="container">
+            <a href="index.html" class="menu-page-footer__back">&larr; Back to Peko Peko Eatery</a>
+            <p class="menu-page-footer__credit">
+                    Designed by <a href="https://trexobyte.com" class="footer-credit-link trexobyte-credit" target="_blank" rel="noopener noreferrer">TrexoByte</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="menu-data.js"></script>
+    <script src="menu-order.js"></script>
+
+    <!-- ===== DRINK PROMPT MODAL ===== -->
+    <div class="drink-prompt" id="drinkPrompt" aria-hidden="true">
+        <div class="drink-prompt__backdrop" id="drinkPromptBackdrop"></div>
+        <div class="drink-prompt__sheet" role="dialog" aria-modal="true" aria-labelledby="drinkPromptHeading">
+            <div class="drink-prompt__drag-handle"></div>
+            <div class="drink-prompt__inner">
+                <p class="drink-prompt__eyebrow">&#129380; Complete your order</p>
+                <h2 class="drink-prompt__heading" id="drinkPromptHeading">Pair with a drink?</h2>
+                <p class="drink-prompt__sub" id="drinkPromptSub">Most guests love a cold drink with this order &#8212; upgrade your meal.</p>
+
+                <!-- Psychology hero pick (most profitable) -->
+                <div class="drink-prompt__hero-card" id="drinkPromptHeroCard" data-drink-id="">
+                    <span class="drink-prompt__hero-card__emoji" id="drinkPromptHeroEmoji">&#127866;</span>
+                    <div class="drink-prompt__hero-card__info">
+                        <p class="drink-prompt__hero-card__name" id="drinkPromptHeroName">Gorkha Strong <span class="drink-prompt__hero-card__badge">Most Popular</span></p>
+                        <p class="drink-prompt__hero-card__desc" id="drinkPromptHeroDesc">Nepal&#39;s favourite bold brew &#8212; the perfect match for grilled &amp; spicy food.</p>
+                    </div>
+                    <span class="drink-prompt__hero-card__price" id="drinkPromptHeroPrice">Rs. 420</span>
+                </div>
+
+                <!-- Quick pick chips -->
+                <p class="drink-prompt__quick-label">Or choose something else</p>
+                <div class="drink-prompt__chips" id="drinkPromptChips"></div>
+
+                <div class="drink-prompt__actions">
+                    <button type="button" class="drink-prompt__btn-yes" id="drinkPromptYes">&#10003; Add &amp; Continue</button>
+                    <button type="button" class="drink-prompt__btn-no" id="drinkPromptNo">No thanks</button>
+                    <button type="button" class="drink-prompt__btn-no" id="drinkPromptMenu" style="margin-top: 0.5rem; text-decoration: underline;">View Drinks Menu</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+    (function() {
+        /* =============================================
+           DRINKS DATA  - id, name, price, [note]
+           ============================================= */
+        var DRINKS = [
+            // Mocktails
+            { id:'d-sunrise',    cat:'Mocktails',      name:'Sunrise Mocktail',             price:300 },
+            { id:'d-angel',      cat:'Mocktails',      name:'Blue Angel',                   price:220 },
+            { id:'d-cinderella', cat:'Mocktails',      name:'Cinderella',                   price:270 },
+            // Soft drinks
+            { id:'d-coke',       cat:'Soft Drinks',    name:'Coke', price:95  },
+            { id:'d-fanta',      cat:'Soft Drinks',    name:'Fanta', price:95  },
+            { id:'d-sprite',     cat:'Soft Drinks',    name:'Sprite', price:95  },
+            { id:'d-soda',       cat:'Soft Drinks',    name:'Soda', price:95  },
+            { id:'d-mojito',     cat:'Soft Drinks',    name:'Mint Mojito',                  price:200 },
+            { id:'d-mlr',        cat:'Soft Drinks',    name:'Mint Lime Refresher',          price:190 },
+            { id:'d-coldcoffee', cat:'Soft Drinks',    name:'Cold Milk Coffee',             price:280 },
+            { id:'d-peacht',     cat:'Soft Drinks',    name:'Peach Iced Tea',               price:175 },
+            { id:'d-lemict',     cat:'Soft Drinks',    name:'Lemon Iced Tea',               price:175 },
+            { id:'d-icelemon',   cat:'Soft Drinks',    name:'Iced Lemon Water',             price:80  },
+            { id:'d-mangojuice', cat:'Soft Drinks',    name:'Mango / Orange Juice',         price:150 },
+            { id:'d-cranjuice',  cat:'Soft Drinks',    name:'Cranberry / Pomegranate Juice',price:160 },
+            { id:'d-limesoda',   cat:'Soft Drinks',    name:'Lime Soda',                    price:140 },
+            { id:'d-energy',     cat:'Soft Drinks',    name:'Xtreme Energy Drink',          price:165 },
+            // Hot drinks
+            { id:'d-hotchoc',    cat:'Hot Drinks',     name:'Hot Chocolate',                price:200 },
+            { id:'d-milktea',    cat:'Hot Drinks',     name:'Milk Tea',                     price:50  },
+            { id:'d-blacktea',   cat:'Hot Drinks',     name:'Black Tea',                    price:35  },
+            { id:'d-cardtea',    cat:'Hot Drinks',     name:'Cardamom Milk Tea',            price:65  },
+            { id:'d-greentea',   cat:'Hot Drinks',     name:'Green Tea',                    price:50  },
+            { id:'d-lemontea',   cat:'Hot Drinks',     name:'Lemon Tea',                    price:65  },
+            { id:'d-hotlemon',   cat:'Hot Drinks',     name:'Hot Lemon',                    price:65  },
+            { id:'d-hotlemonh',  cat:'Hot Drinks',     name:'Hot Lemon with Honey',         price:120 },
+            { id:'d-coffee',     cat:'Hot Drinks',     name:'Black Coffee (Instant)',        price:50  },
+            // Beer
+            { id:'d-gorkha',     cat:'Beer',           name:'Gorkha Strong',                price:420 },
+            { id:'d-tuborg',     cat:'Beer',           name:'Tuborg',                       price:550 },
+            { id:'d-bara',       cat:'Beer',           name:'Barasinghe Pilsner',           price:540 },
+            { id:'d-carls',      cat:'Beer',           name:'Carlsberg',                    price:590 },
+            { id:'d-somersby',   cat:'Beer',           name:'Somersby Apple Cider',         price:260 },
+            // Spirit domestic (half = default serving)
+            { id:'d-odr-h',      cat:'Spirit Domestic',name:'Old Durbar Regular (Half)',    price:2000},
+            { id:'d-odc-h',      cat:'Spirit Domestic',name:'Old Durbar Chimney (Half)',    price:2600},
+            { id:'d-mustang-h',  cat:'Spirit Domestic',name:'Mustang Gold (Half)',          price:900 },
+            { id:'d-8848-h',     cat:'Spirit Domestic',name:'8848 Vodka (Half)',            price:1500},
+            { id:'d-khukuri-h',  cat:'Spirit Domestic',name:'Khukuri Rum (Half)',           price:1400},
+            { id:'d-gurkha-h',   cat:'Spirit Domestic',name:'Gurkhas & Guns (Half)',        price:2200},
+            { id:'d-aaila-h',    cat:'Spirit Domestic',name:'Aaila (Half)',                 price:400 },
+            // Spirit imported (full)
+            { id:'d-dblack-f',   cat:'Spirit Imported',name:'Double Black (Full)',          price:10000},
+            { id:'d-redlabel-f', cat:'Spirit Imported',name:'Red Label (Full)',             price:7500 },
+            { id:'d-jack-f',     cat:'Spirit Imported',name:"Jack Daniel's (Full)",         price:8400 },
+            // Wine
+            { id:'d-bigmaster',  cat:'Wine',           name:'Big Master Red (Glass)',       price:400 },
+            { id:'d-gossips',    cat:'Wine',           name:'Gossips Sweet Lips (Glass)',   price:600 },
+        ];
+
+        /* Map id -> drink */
+        var DRINKS_MAP = {};
+        DRINKS.forEach(function(d){ DRINKS_MAP[d.id] = d; });
+
+        /* drinksCart: id -> qty */
+        var drinksCart = new Map();
+
+        function drinkTotal() {
+            var t = 0;
+            drinksCart.forEach(function(qty, id){ t += (DRINKS_MAP[id]?.price || 0) * qty; });
+            return t;
+        }
+        function drinkCount() {
+            var c = 0;
+            drinksCart.forEach(function(qty){ c += qty; });
+            return c;
+        }
+
+        /* Render stepper for one drink id */
+        function stepperFor(id) {
+            var qty = drinksCart.get(id) || 0;
+            return '<div class="dcat__row-stepper" data-drink-stepper="'+id+'">'
+                + '<button class="dcat__step-btn" data-drink-minus="'+id+'">&#8722;</button>'
+                + '<span class="dcat__step-val'+(qty===0?' dcat__step-val--zero':'')+'" data-drink-val="'+id+'">'+qty+'</span>'
+                + '<button class="dcat__step-btn" data-drink-plus="'+id+'">+</button>'
+                + '</div>';
+        }
+
+        /* Inject steppers into every dcat__row that has a data-drink-id attr
+           We add data-drink-id to rows by scanning DRINKS and matching name text - simpler: we inject via JS */
+        function injectSteppers() {
+            /* For simple rows (Soft Drinks, Hot Drinks, Beer, Wine) we match by text content */
+            var rows = document.querySelectorAll('.dcat__row, .dcat__row--card, .dcat__row--3, .dcat__row--4, .dcat__row--5');
+            rows.forEach(function(row) {
+                if (row.querySelector('.dcat__row-stepper')) return; // already done
+                var nameEl = row.querySelector('.dcat__name');
+                if (!nameEl) return;
+                var rawName = nameEl.textContent.trim();
+                var drink = DRINKS.find(function(d){ return rawName.startsWith(d.name.split(' (')[0]); });
+                if (!drink) return;
+                row.dataset.drinkId = drink.id;
+                row.insertAdjacentHTML('beforeend', stepperFor(drink.id));
+            });
+        }
+
+        function updateSteppers() {
+            document.querySelectorAll('[data-drink-stepper]').forEach(function(el) {
+                var id = el.dataset.drinkStepper;
+                var qty = drinksCart.get(id) || 0;
+                var val = el.querySelector('[data-drink-val]');
+                if (val) { val.textContent = qty; val.className = 'dcat__step-val' + (qty===0?' dcat__step-val--zero':''); }
+            });
+        }
+
+        function updateCartBar() {
+            var count = drinkCount();
+            var total = drinkTotal();
+            var bar = document.getElementById('drinksCartBar');
+            var label = document.getElementById('drinksCartLabel');
+            if (!bar) return;
+            if (count > 0) {
+                bar.classList.add('drinks-panel__cart-bar--visible');
+                if (label) label.textContent = count + ' drink'+(count>1?'s':'')+' added  ·  Rs. '+total.toLocaleString('en-NP');
+            } else {
+                bar.classList.remove('drinks-panel__cart-bar--visible');
+            }
+            /* Also expose for WhatsApp builder */
+            window.pekoDrinksCart = drinksCart;
+            window.pekoDrinksMap  = DRINKS_MAP;
+        }
+
+        function changeDrinkQty(id, delta) {
+            var next = (drinksCart.get(id) || 0) + delta;
+            if (next <= 0) drinksCart.delete(id);
+            else drinksCart.set(id, next);
+            updateSteppers();
+            updateCartBar();
+            if (window.pekoUpdateCartUI) window.pekoUpdateCartUI();
+        }
+
+        /* ---- Panel open/close ---- */
+        var drinksFab       = document.getElementById('drinksFab');
+        var drinksPanel     = document.getElementById('drinksPanel');
+        var drinksBd        = document.getElementById('drinksPanelBackdrop');
+        var drinksClose     = document.getElementById('drinksPanelClose');
+        var drinksCartDone  = document.getElementById('drinksCartDone');
+        var cartUpsellAll   = document.getElementById('cartUpsellSeeAll');
+        var orderDialog     = document.getElementById('menuOrderDialog');
+
+        function openDrinks() {
+            drinksPanel.classList.add('drinks-panel--open');
+            drinksPanel.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('menu-dialog-open');
+            injectSteppers();
+            updateSteppers();
+        }
+        function closeDrinks() {
+            drinksPanel.classList.remove('drinks-panel--open');
+            drinksPanel.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('menu-dialog-open');
+        }
+
+        drinksFab?.addEventListener('click', openDrinks);
+        drinksClose?.addEventListener('click', closeDrinks);
+        drinksBd?.addEventListener('click', closeDrinks);
+        drinksCartDone?.addEventListener('click', closeDrinks);
+
+        cartUpsellAll?.addEventListener('click', function () {
+            orderDialog.classList.remove('menu-order-dialog--open');
+            orderDialog.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('menu-dialog-open');
+            openDrinks();
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && drinksPanel.classList.contains('drinks-panel--open')) closeDrinks();
+        });
+
+        /* Drink stepper delegation on the panel body */
+        document.getElementById('drinksPanel')?.addEventListener('click', function(e) {
+            var plus  = e.target.closest('[data-drink-plus]');
+            var minus = e.target.closest('[data-drink-minus]');
+            if (plus)  changeDrinkQty(plus.dataset.drinkPlus,   1);
+            if (minus) changeDrinkQty(minus.dataset.drinkMinus, -1);
+        });
+
+        /* ---- Upsell chip toggle (quick-add from cart dialog) ---- */
+        var upsellSelected = new Set();
+        document.querySelectorAll('.cart-upsell__chip').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var drink = btn.dataset.drink;
+                if (upsellSelected.has(drink)) {
+                    upsellSelected.delete(drink);
+                    btn.classList.remove('cart-upsell__chip--added');
+                } else {
+                    upsellSelected.add(drink);
+                    btn.classList.add('cart-upsell__chip--added');
+                }
+            });
+        });
+
+        /* Expose for menu-order.js WhatsApp builder */
+        window.pekoUpsellDrinks = upsellSelected;
+        window.pekoDrinksCart   = drinksCart;
+        window.pekoDrinksMap    = DRINKS_MAP;
+        window.pekoChangeDrinkQty = changeDrinkQty;
+    })();
+    </script>
+
+    <script>
+    /* ============================================
+       DRINK PROMPT MODAL - Psychology upsell
+       Shows when customer adds first food item
+       with no drinks. Orders high-margin drinks first.
+       ============================================ */
+    (function() {
+        var prompt   = document.getElementById('drinkPrompt');
+        var backdrop = document.getElementById('drinkPromptBackdrop');
+        var btnYes   = document.getElementById('drinkPromptYes');
+        var btnNo    = document.getElementById('drinkPromptNo');
+        var heroCard = document.getElementById('drinkPromptHeroCard');
+        var heroEmoji= document.getElementById('drinkPromptHeroEmoji');
+        var heroName = document.getElementById('drinkPromptHeroName');
+        var heroDesc = document.getElementById('drinkPromptHeroDesc');
+        var heroPrice= document.getElementById('drinkPromptHeroPrice');
+        var chipsEl  = document.getElementById('drinkPromptChips');
+        var subEl    = document.getElementById('drinkPromptSub');
+
+        if (!prompt) return;
+
+        /* Psychology-ordered drink picks: high-margin & popular first.
+           Hero = most profitable popular item (Gorkha Strong beer).
+           Chips = profitable premium options nudging upgrade. */
+        var HERO = {
+            id: 'd-coke',
+            emoji: '\u{1F964}',
+            name: 'Coke',
+            badge: 'Most Popular',
+            desc: "A refreshing cold drink \u2014 the perfect match for your meal.",
+            price: 95
+        };
+
+        /* Quick-pick chips ordered for maximum upsell:
+           expensive / premium first to anchor high, cheaper last as fallback */
+        var CHIPS = [
+            { id: 'd-mojito',     label: '\u{1F33F} Mint Mojito \u2014 Rs. 200',        badge: 'Signature' },
+            { id: 'd-sunrise',    label: '\u{1F33C} Sunrise Mocktail \u2014 Rs. 300',   badge: 'Premium' },
+            { id: 'd-coldcoffee', label: '\u2615 Cold Milk Coffee \u2014 Rs. 280' },
+            { id: 'd-cinderella', label: '\u{1F378} Cinderella Mocktail \u2014 Rs. 270' },
+            { id: 'd-tuborg',     label: '\u{1F37A} Tuborg \u2014 Rs. 550' },
+            { id: 'd-gorkha',     label: '\u{1F37A} Gorkha Strong \u2014 Rs. 420' },
+        ];
+
+        /* Sub messages rotated to create social proof & urgency */
+        var SUBS = [
+            'Most guests pair a drink \u2014 complete your meal experience.',
+            '9 out of 10 tables order a drink with this \u2014 don\u2019t miss out.',
+            'A drink makes every bite better \u2014 treat yourself.',
+            'Great food deserves a great drink \u2014 add one now.',
+        ];
+
+        var selectedIds = new Set();
+        var heroSelected = false;
+
+        function buildChips() {
+            chipsEl.innerHTML = '';
+            CHIPS.forEach(function(c) {
+                var btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'drink-prompt__chip' + (selectedIds.has(c.id) ? ' drink-prompt__chip--selected' : '');
+                btn.textContent = c.label;
+                btn.addEventListener('click', function() {
+                    if (selectedIds.has(c.id)) {
+                        selectedIds.delete(c.id);
+                        btn.classList.remove('drink-prompt__chip--selected');
+                    } else {
+                        selectedIds.add(c.id);
+                        btn.classList.add('drink-prompt__chip--selected');
+                    }
+                });
+                chipsEl.appendChild(btn);
+            });
+        }
+
+        var promptOnCloseCallback = null;
+
+        function openPrompt(onClose) {
+            promptOnCloseCallback = typeof onClose === 'function' ? onClose : null;
+            /* Random subtitle */
+            subEl.textContent = SUBS[Math.floor(Math.random() * SUBS.length)];
+
+            /* Setup hero */
+            heroEmoji.textContent = HERO.emoji;
+            heroName.innerHTML = HERO.name + ' <span class="drink-prompt__hero-card__badge">' + HERO.badge + '</span>';
+            heroDesc.textContent = HERO.desc;
+            heroPrice.textContent = 'Rs. ' + HERO.price.toLocaleString('en-NP');
+            heroCard.dataset.drinkId = HERO.id;
+            heroSelected = false;
+            heroCard.classList.remove('drink-prompt__chip--selected');
+            heroCard.style.background = '';
+            heroCard.style.borderColor = '';
+
+            selectedIds.clear();
+            buildChips();
+
+            prompt.classList.add('drink-prompt--open');
+            prompt.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('menu-dialog-open');
+        }
+
+        function closePrompt() {
+            prompt.classList.remove('drink-prompt--open');
+            prompt.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('menu-dialog-open');
+            
+            if (promptOnCloseCallback) {
+                var cb = promptOnCloseCallback;
+                promptOnCloseCallback = null;
+                setTimeout(cb, 50); /* slight delay for animation */
+            }
+        }
+
+        function applySelections() {
+            if (!window.pekoChangeDrinkQty) return;
+            /* Add hero if selected */
+            if (heroSelected) {
+                window.pekoChangeDrinkQty(HERO.id, 1);
+            }
+            /* Add any chip selections */
+            selectedIds.forEach(function(id) {
+                window.pekoChangeDrinkQty(id, 1);
+            });
+            /* Refresh food cart UI to reflect drinks */
+            if (window.pekoUpdateCartUI) window.pekoUpdateCartUI();
+        }
+
+        /* Hero card click = toggle selection */
+        heroCard.addEventListener('click', function() {
+            heroSelected = !heroSelected;
+            if (heroSelected) {
+                heroCard.style.background = 'linear-gradient(135deg, rgba(220,20,60,0.35) 0%, rgba(220,20,60,0.15) 100%)';
+                heroCard.style.borderColor = 'rgba(220,20,60,0.8)';
+            } else {
+                heroCard.style.background = '';
+                heroCard.style.borderColor = '';
+            }
+        });
+
+        btnYes.addEventListener('click', function() {
+            applySelections();
+            closePrompt();
+            /* Open drinks panel if nothing was quickly picked, so they can browse */
+            var anyPicked = heroSelected || selectedIds.size > 0;
+            if (!anyPicked && window.pekoChangeDrinkQty) {
+                /* Auto-add hero as default on "Add & Continue" with nothing selected */
+                window.pekoChangeDrinkQty(HERO.id, 1);
+                if (window.pekoUpdateCartUI) window.pekoUpdateCartUI();
+            }
+        });
+
+        btnNo.addEventListener('click', closePrompt);
+        backdrop.addEventListener('click', closePrompt);
+
+        var btnMenu = document.getElementById('drinkPromptMenu');
+        if (btnMenu) {
+            btnMenu.addEventListener('click', function() {
+                closePrompt();
+                var fab = document.getElementById('drinksFab');
+                if (fab) fab.click();
+            });
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && prompt.classList.contains('drink-prompt--open')) closePrompt();
+        });
+
+        /* Expose so menu-order.js can trigger it */
+        window.pekoShowDrinkPrompt = openPrompt;
+    })();
+    </script>
+</body>
+</html>
+

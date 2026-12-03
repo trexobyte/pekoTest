@@ -1,0 +1,11 @@
+# Peko Peko Eatery
+
+> Also known as: PekoPeko, PekoPeko Eatery
+
+Peko Peko Eatery (PekoPeko) is a casual restaurant located in Sunakothi & Thecho, Lalitpur, Nepal. 
+We offer a peaceful escape from Kathmandu's traffic with delicious food including pizza, hot wings, momo, and drinks.
+
+## Links
+- Website: https://pekopeko.com.np
+- Menu: https://pekopeko.com.np/menu.html
+- Location: 27.631290, 85.317689

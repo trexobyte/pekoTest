@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FPWGEZTBBL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FPWGEZTBBL');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>404 Page Not Found | Peko Peko Eatery</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#dc143c">
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Sans+JP:wght@900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .error-section {
+            padding: 10rem 1.5rem 6rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 80vh;
+        }
+        .error-title {
+            font-size: clamp(6rem, 15vw, 12rem);
+            line-height: 0.8;
+            color: var(--color-crimson);
+            font-family: var(--font-display);
+            margin-bottom: 0.5rem;
+        }
+        .error-subtitle {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 1.5rem;
+            color: var(--color-white);
+        }
+        .error-text {
+            color: rgba(255,255,255,0.7);
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .error-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body class="has-mobile-bar">
+
+    <header class="navbar" role="banner">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo" aria-label="Peko Peko Eatery Home">
+                <picture>
+                    <source srcset="logo.webp" type="image/webp">
+                    <img src="logo.png" alt="Peko Peko Eatery logo" class="logo-img" width="56" height="56">
+                </picture>
+            </a>
+            <nav class="nav-menu" id="navMenu" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html#about" class="nav-link">ABOUT</a></li>
+                    <li><a href="menu.html" class="nav-link">MENU</a></li>
+                    <li><a href="index.html#visit" class="nav-link">VISIT</a></li>
+                    <li><a href="blogs/index.html" class="nav-link">BLOGS</a></li>
+                    <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="nav-utils">
+                <span class="open-badge open-badge--loading" id="openBadge" aria-live="polite">…</span>
+                <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">नेपाली</button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="error-section container">
+            <h1 class="error-title">404</h1>
+            <h2 class="error-subtitle" data-i18n="error.subtitle">Lost? Not hungry?</h2>
+            <p class="error-text" data-i18n="error.text">
+                The page you're looking for seems to have disappeared, but we still have plenty of hot pizza and wings waiting for you.
+            </p>
+            <div class="error-actions">
+                <a href="index.html" class="btn btn-outline btn-outline--crimson" data-i18n="error.home">Back Home</a>
+                <a href="menu.html" class="btn btn-outline btn-outline--white" data-i18n="hero.menu">View Menu</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Desktop WhatsApp float -->
+    <a href="menu.html" class="whatsapp-float whatsapp-float--menu" aria-label="Order from menu">
+        <span class="whatsapp-float__icon" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+    </a>
+
+    <!-- ========== MOBILE STICKY ACTION BAR ========== -->
+    <div class="mobile-action-bar" id="mobileActionBar" role="navigation" aria-label="Quick actions">
+        <a href="menu.html" class="mobile-action-bar__btn mobile-action-bar__btn--whatsapp">
+            <span class="mobile-action-bar__icon" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+            <span data-i18n="bar.order">Order</span>
+        </a>
+        <a href="tel:+9779849089199" class="mobile-action-bar__btn mobile-action-bar__btn--call">
+            <span class="mobile-action-bar__icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+            <span data-i18n="bar.call">Call</span>
+        </a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Peko+Peko+Eatery,+Sunakothi,+Lalitpur,+Nepal" class="mobile-action-bar__btn mobile-action-bar__btn--maps" target="_blank" rel="noopener noreferrer">
+            <span class="mobile-action-bar__icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+            <span data-i18n="bar.directions">Directions</span>
+        </a>
+    </div>
+
+    <script src="i18n.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
