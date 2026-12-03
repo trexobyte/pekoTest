@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const day = nepal.getDay();
         const minutes = nepal.getHours() * 60 + nepal.getMinutes();
         const openAt = 7 * 60;
-        const closeAt = 23 * 60;
+        const closeAt = 22 * 60;
         const lang = window.PekoI18n.lang;
         const t = (key) => window.PekoI18n.strings[key]?.[lang] || window.PekoI18n.strings[key]?.en || '';
 
